@@ -1,7 +1,7 @@
 <img src="docs/brand/ground-truth-mark.svg" alt="Ground Truth logo" width="72" align="left">
 
-# Ground Truth
-
+# Ground Truth.
+  
 **Live demo: https://safety-twin.onrender.com** · CS3235 Team 5, *AI-Based Construction Safety Inspection and Compliance*
 
 <br clear="left">
