@@ -4,6 +4,10 @@
   
 **Live demo: https://safety-twin.onrender.com** · CS3235 Team 5, *AI-Based Construction Safety Inspection and Compliance*
 
+> This is Sree Vardhan Desu's standalone mirror of the
+> [CS3235 Team 5 repository](https://github.com/Pranav-Nayak-123/construction-safety-twin).
+> The complete team commit history and author attribution are preserved.
+
 <br clear="left">
 
 Upload a fixed-camera construction-site video on the site, or process one on the workstation, and get:
